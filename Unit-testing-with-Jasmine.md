@@ -1,6 +1,8 @@
 JIRA Time Logger employs [Jasmine](http://jasmine.github.io/2.0/introduction.html) for its unit testing.
 This is used in conjunction with [Jasq](https://github.com/biril/jasq) for better [RequireJS](http://requirejs.org/) support.
 
+Any pull request that adds logic but is not accompanied by tests will be rejected. Any PR that breaks any existing tests will be rejected.
+
 ## Coverage ##
 This project does not attempt full test coverage. Things like setters and getters are rarely tested and things that can be tested visually such as DOM manipulation is also rarely tested.
 What the tests do attempt to cover is the core logic of the application such as the timing functions.
